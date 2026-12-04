@@ -27,30 +27,6 @@ export default function Services() {
         "Conversational search optimization",
         "AI visibility tracking"
       ]
-    },
-    {
-      icon: "📱",
-      title: "Social Media SEO",
-      description: "Optimaliseer je zichtbaarheid op TikTok, YouTube, Instagram en Reddit. Deze platforms zijn zoekmachines geworden — wij zorgen dat je bovenaan verschijnt.",
-      features: [
-        "Platform-specifieke optimalisatie",
-        "Hashtag strategie",
-        "Algoritme-optimalisatie",
-        "Content structurering",
-        "Engagement maximalisatie"
-      ]
-    },
-    {
-      icon: "📊",
-      title: "Traffic Services",
-      description: "Versterk je online aanwezigheid met gerichte, echte bezoekers. Van web traffic tot YouTube views — we leveren kwaliteit die converteert.",
-      features: [
-        "Gerichte web traffic",
-        "YouTube video promotie",
-        "Airbnb listing traffic",
-        "Platform-specifieke campaigns",
-        "Meetbare resultaten"
-      ]
     }
   ];
 
@@ -62,9 +38,7 @@ export default function Services() {
     { name: "ChatGPT", category: "AI Search" },
     { name: "Perplexity", category: "AI Search" },
     { name: "Claude", category: "AI Search" },
-    { name: "YouTube", category: "Social" },
-    { name: "TikTok", category: "Social" },
-    { name: "Instagram", category: "Social" }
+    { name: "Google Gemini", category: "AI Search" }
   ];
 
   return (
@@ -149,7 +123,7 @@ export default function Services() {
               Onze Diensten
             </h2>
             <p className="text-body text-[#5d524b]/80">
-              Expertise in marketplace rankings, AI-zichtbaarheid, social media SEO en gerichte traffic
+              Expertise in marketplace rankings en AI-zichtbaarheid
             </p>
           </div>
 
