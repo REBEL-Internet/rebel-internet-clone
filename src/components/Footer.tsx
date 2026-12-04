@@ -6,6 +6,7 @@ const translations = {
     tagline: 'We creëren en beheren 30+ unieke webconcepten wereldwijd sinds onze oprichting.',
     quickLinks: 'Snelle Links',
     about: 'Over Ons',
+    services: 'Diensten',
     projects: 'Projecten',
     contact: 'Contact',
     resources: 'Bronnen',
@@ -26,6 +27,7 @@ const translations = {
     tagline: 'Creating & running 30+ unique web concepts worldwide since our foundation.',
     quickLinks: 'Quick Links',
     about: 'About Us',
+    services: 'Services',
     projects: 'Projects',
     contact: 'Contact',
     resources: 'Resources',
@@ -73,6 +75,7 @@ export function Footer({ lang = 'nl' }: { lang?: 'nl' | 'en' }) {
             <nav className="flex flex-col gap-2">
               {[
                 { href: '/about', label: t.about },
+                { href: '/diensten', label: t.services },
                 { href: '/projects', label: t.projects },
                 { href: '/contact-us', label: t.contact }
               ].map((link) => (

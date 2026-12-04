@@ -8,12 +8,14 @@ import { useState, useEffect } from 'react';
 const translations = {
   nl: {
     about: 'Over Ons',
+    services: 'Diensten',
     socialResponsibility: 'Sociale Verantwoordelijkheid',
     contact: 'Contact',
     projects: 'Projecten'
   },
   en: {
     about: 'About Us',
+    services: 'Services',
     socialResponsibility: 'Social Responsibility',
     contact: 'Contact Us',
     projects: 'Projects'
@@ -53,6 +55,7 @@ export function Header({ lang = 'nl' }: { lang?: 'nl' | 'en' }) {
         <nav className="hidden md:flex items-center gap-8">
           {[
             { href: '/about', label: t.about },
+            { href: '/diensten', label: t.services },
             { href: '/social-responsibility', label: t.socialResponsibility },
             { href: '/contact-us', label: t.contact },
             { href: '/projects', label: t.projects }
@@ -102,6 +105,7 @@ export function Header({ lang = 'nl' }: { lang?: 'nl' | 'en' }) {
           <nav className="flex flex-col p-6">
             {[
               { href: '/about', label: t.about },
+              { href: '/diensten', label: t.services },
               { href: '/social-responsibility', label: t.socialResponsibility },
               { href: '/contact-us', label: t.contact },
               { href: '/projects', label: t.projects }
